@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KIRAZ PRINT | PT. Kiraz Anugerah Perkasa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --primary: #142B4A;
+  --secondary: #48A3C8;
+  --accent: #F49A38;
+  --neutral: #F4F7FA;
+  --dark: #252525;
+  --gray: #718096;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--dark);
+  background: white;
+}
+
+.container {
+  width: 88%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* NAVBAR */
+
+header {
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 15px #142b4a0c;
+}
+
+nav {
+  height: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: Manrope, sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.logo span {
+  color: var(--secondary);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  font-size: 13px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--secondary);
+}
+
+.nav-button {
+  background: var(--primary);
+  color: white !important;
+  padding: 12px 20px;
+  border-radius: 4px;
+}
+
+.menu {
+  display: none;
+  font-size: 25px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* BERANDA */
+
+.hero {
+  background: var(--neutral);
+  padding: 85px 0;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.label {
+  color: var(--secondary);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-family: Manrope, sans-serif;
+  font-size: clamp(42px, 5vw, 65px);
+  line-height: 1.15;
+  color: var(--primary);
+  margin-bottom: 25px;
+}
+
+.hero h1 span,
+.about-text h2 span,
+.section-heading h2 span,
+.contact-text h2 span {
+  color: var(--secondary);
+}
+
+.hero p {
+  color: var(--gray);
+  font-size: 14px;
+  line-height: 1.9;
+  max-width: 450px;
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 23px;
+  background: var(--primary);
+  color: white;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: var(--secondary);
+  transform: translateY(-3px);
+}
+
+.link {
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* FOTO HERO */
+
+.hero-image {
+  height: 390px;
+  background: #dce8ef;
+  overflow: hidden;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* INFO STRIP */
+
+.info-strip {
+  background: var(--primary);
+  color: white;
+  padding: 23px 0;
+}
+
+.info-strip .container {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+/* SECTION */
+
+.section {
+  padding: 90px 0;
+  scroll-margin-top: 75px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 45px;
+}
+
+.section-heading h2 {
+  font-family: Manrope;
+  font-size: 43px;
+  line-height: 1.2;
+  color: var(--primary);
+}
+
+.section-heading p {
+  color: var(--gray);
+  font-size: 13px;
+  line-height: 1.8;
+  max-width: 330px;
+}
+
+/* LAYANAN */
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.service-card {
+  transition: .3s;
+}
+
+.service-card:hover {
+  transform: translateY(-7px);
+}
+
+.service-image {
+  height: 220px;
+  overflow: hidden;
+  background: var(--neutral);
+}
+
+.service-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: .4s;
+}
+
+.service-card:hover img {
+  transform: scale(1.05);
+}
+
+.service-info {
+  padding: 20px 0;
+}
+
+.service-info h3 {
+  color: var(--primary);
+  font-family: Manrope;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.service-info p {
+  color: var(--gray);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* TENTANG KAMI */
+
+.about {
+  background: var(--neutral);
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 75px;
+  align-items: center;
+}
+
+.about-image {
+  height: 370px;
+  overflow: hidden;
+  background: #dce8ef;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-text h2 {
+  font-family: Manrope;
+  font-size: 43px;
+  color: var(--primary);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  color: var(--gray);
+  font-size: 13px;
+  line-height: 2;
+  margin-bottom: 15px;
+}
+
+/* VISI MISI */
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 1px solid #e0e5ea;
+}
+
+.value-card {
+  padding: 35px;
+}
+
+.value-card:not(:last-child) {
+  border-right: 1px solid #e0e5ea;
+}
+
+.value-number {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.value-card h3 {
+  color: var(--primary);
+  font-family: Manrope;
+  font-size: 21px;
+  margin: 20px 0 12px;
+}
+
+.value-card p {
+  color: var(--gray);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.value-card:nth-child(2) {
+  background: var(--primary);
+}
+
+.value-card:nth-child(2) h3 {
+  color: white;
+}
+
+.value-card:nth-child(2) p {
+  color: #c4d0dc;
+}
+
+/* PORTOFOLIO */
+
+.portfolio {
+  background: var(--neutral);
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.portfolio-item {
+  height: 270px;
+  overflow: hidden;
+  position: relative;
+  background: #dce8ef;
+}
+
+.portfolio-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .4s;
+  display: block;
+}
+
+.portfolio-item:hover img {
+  transform: scale(1.06);
+}
+
+.portfolio-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 35px 20px 20px;
+  color: white;
+  background: linear-gradient(transparent, #000b);
+}
+
+.portfolio-caption small {
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.portfolio-caption h3 {
+  font-family: Manrope;
+  font-size: 21px;
+  margin-top: 5px;
+}
+
+/* KONTAK */
+
+.contact {
+  background: var(--neutral);
+}
+
+.contact-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+
+.contact-text h2 {
+  font-family: Manrope;
+  font-size: 45px;
+  color: var(--primary);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.contact-text > p {
+  font-size: 13px;
+  color: var(--gray);
+  line-height: 1.9;
+}
+
+.contact-detail {
+  margin-top: 35px;
+}
+
+.contact-detail div {
+  margin-bottom: 22px;
+}
+
+.contact-detail small {
+  display: block;
+  color: var(--secondary);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.contact-detail strong {
+  color: var(--primary);
+  font-size: 13px;
+}
+
+.contact-form {
+  background: white;
+  padding: 35px;
+  box-shadow: 0 10px 30px #142b4a0c;
+}
+
+.contact-form h3 {
+  font-family: Manrope;
+  color: var(--primary);
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+.contact-form label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  margin: 15px 0 7px;
+  color: var(--primary);
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dce3e9;
+  border-radius: 4px;
+  outline: none;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--secondary);
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--primary);
+  color: white;
+  padding: 35px 0 20px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 25px;
+}
+
+.footer-content h2 {
+  font-family: Manrope;
+  font-size: 23px;
+}
+
+.footer-content h2 span {
+  color: var(--secondary);
+}
+
+.footer-content p {
+  font-size: 11px;
+  color: #c4d0dc;
+  line-height: 1.8;
+}
+
+.footer-bottom {
+  border-top: 1px solid #ffffff25;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: #b9c7d5;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+  .hero-content,
+  .about-content,
+  .contact-content {
+    grid-template-columns: 1fr;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-content,
+  .contact-content {
+    gap: 40px;
+  }
+
+  .hero-image {
+    height: 330px;
+  }
+}
+
+@media(max-width: 600px) {
+  .container {
+    width: 90%;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hero {
+    padding: 60px 0;
+  }
+
+  .hero h1 {
+    font-size: 43px;
+  }
+
+  .buttons {
+    flex-wrap: wrap;
+  }
+
+  .section {
+    padding: 65px 0;
+  }
+
+  .section-heading {
+    display: block;
+  }
+
+  .section-heading h2,
+  .about-text h2,
+  .contact-text h2 {
+    font-size: 34px;
+  }
+
+  .section-heading p {
+    margin-top: 18px;
+  }
+
+  .service-image {
+    height: 160px;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .value-card {
+    border-right: none !important;
+    border-bottom: 1px solid #e0e5ea;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-item {
+    height: 240px;
+  }
+
+  .contact-form {
+    padding: 23px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .info-strip .container {
+    font-size: 9px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+<nav class="container">
+
+  <a href="#beranda" class="logo">
+    KIRAZ<span>PRINT.</span>
+  </a>
+
+  <button class="menu" id="menu">☰</button>
+
+  <div class="nav-links" id="navLinks">
+    <a href="#beranda">Beranda</a>
+    <a href="#tentang">Tentang Kami</a>
+    <a href="#layanan">Layanan</a>
+    <a href="#portofolio">Portofolio</a>
+    <a href="#kontak">Kontak</a>
+    <a href="#kontak" class="nav-button">Konsultasi ↗</a>
+  </div>
+
+</nav>
+</header>
+
+
+<!-- BERANDA -->
+
+<section class="hero" id="beranda">
+<div class="container hero-content">
+
+  <div>
+    <div class="label">
+      SOLUSI CETAK UNTUK KEBUTUHAN ANDA
+    </div>
+
+    <h1>
+      Ide yang bagus,<br>
+      <span>layak dicetak.</span>
+    </h1>
+
+    <p>
+      Dari materi promosi sampai kebutuhan kemasan,
+      kami membantu mengubah ide menjadi hasil cetak
+      yang siap digunakan.
+    </p>
+
+    <div class="buttons">
+      <a href="#layanan" class="btn">Lihat Layanan ↗</a>
+      <a href="#tentang" class="link">Kenali Kami →</a>
+    </div>
+  </div>
+
+  <!-- GANTI FOTO HERO DI SINI -->
+  <div class="hero-image">
+    <img src="images/hero.jpg"
+         alt="Produk percetakan Kiraz Print">
+  </div>
+
+</div>
+</section>
+
+
+<div class="info-strip">
+<div class="container">
+  <span>● SOLUSI BERBAGAI KEBUTUHAN CETAK</span>
+  <span>Praktis · Terarah · Profesional</span>
+</div>
+</div>
+
+
+<!-- LAYANAN -->
+
+<section class="section" id="layanan">
+<div class="container">
+
+  <div class="section-heading">
+    <div>
+      <div class="label">APA YANG KAMI KERJAKAN</div>
+      <h2>Cetak kebutuhanmu,<br><span>mulai dari sini.</span></h2>
+    </div>
+
+    <p>
+      Setiap kebutuhan punya bentuk dan tujuan yang berbeda.
+      Pilih layanan yang paling sesuai dengan kebutuhan Anda.
+    </p>
+  </div>
+
+
+  <div class="service-grid">
+
+    <div class="service-card">
+      <div class="service-image">
+        <!-- GANTI FOTO BANNER -->
+        <img src="images/banner.jpg" alt="Hasil cetak banner">
+      </div>
+      <div class="service-info">
+        <h3>Banner</h3>
+        <p>Media promosi untuk berbagai kegiatan dan kebutuhan usaha.</p>
+      </div>
+    </div>
+
+
+    <div class="service-card">
+      <div class="service-image">
+        <!-- GANTI FOTO BROSUR -->
+        <img src="images/brosur.jpg" alt="Hasil cetak brosur">
+      </div>
+      <div class="service-info">
+        <h3>Brosur</h3>
+        <p>Sampaikan informasi produk dan layanan secara menarik.</p>
+      </div>
+    </div>
+
+
+    <div class="service-card">
+      <div class="service-image">
+        <!-- GANTI FOTO STIKER -->
+        <img src="images/stiker.jpg" alt="Hasil cetak stiker">
+      </div>
+      <div class="service-info">
+        <h3>Stiker</h3>
+        <p>Tambahkan identitas pada kemasan maupun produk Anda.</p>
+      </div>
+    </div>
+
+
+    <div class="service-card">
+      <div class="service-image">
+        <!-- GANTI FOTO KEMASAN -->
+        <img src="images/kemasan.jpg" alt="Hasil cetak kemasan">
+      </div>
+      <div class="service-info">
+        <h3>Kemasan</h3>
+        <p>Kemasan yang membantu produk tampil lebih menarik.</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+
+<!-- TENTANG KAMI -->
+
+<section class="section about" id="tentang">
+<div class="container about-content">
+
+  <div class="about-image">
+    <!-- GANTI FOTO PERUSAHAAN -->
+    <img src="images/perusahaan.jpg" alt="Perusahaan Kiraz Print">
+  </div>
+
+  <div class="about-text">
+    <div class="label">SEDIKIT TENTANG KAMI</div>
+
+    <h2>Membantu ide<br>menjadi <span>nyata.</span></h2>
+
+    <p>
+      PT. Kiraz Anugerah Perkasa merupakan perusahaan
+      yang bergerak di bidang jasa percetakan.
+      Kami menyediakan berbagai kebutuhan cetak untuk
+      individu, pelaku usaha, hingga instansi.
+    </p>
+
+    <p>
+      Kami percaya hasil cetak yang baik bukan hanya
+      soal tampilan, tetapi juga tentang bagaimana
+      sebuah informasi dapat tersampaikan dengan jelas.
+    </p>
+
+    <a href="#kontak" class="btn">Hubungi Kami ↗</a>
+  </div>
+
+</div>
+</section>
+
+
+<!-- VISI MISI -->
+
+<section class="section">
+<div class="container">
+
+  <div class="section-heading">
+    <div>
+      <div class="label">ARAH DAN KOMITMEN</div>
+      <h2>Bekerja dengan<br><span>tujuan yang jelas.</span></h2>
+    </div>
+  </div>
+
+  <div class="values-grid">
+
+    <div class="value-card">
+      <span class="value-number">01 / VISI</span>
+      <h3>Visi</h3>
+      <p>
+        Menjadi perusahaan percetakan yang dapat diandalkan
+        dalam memenuhi kebutuhan cetak dan komunikasi visual pelanggan.
+      </p>
+    </div>
+
+    <div class="value-card">
+      <span class="value-number">02 / MISI</span>
+      <h3>Misi</h3>
+      <p>
+        Memberikan layanan percetakan berkualitas,
+        menyediakan pilihan produk sesuai kebutuhan,
+        serta memudahkan pelanggan melakukan pemesanan.
+      </p>
+    </div>
+
+    <div class="value-card">
+      <span class="value-number">03 / NILAI</span>
+      <h3>Nilai Kami</h3>
+      <p>
+        Ketelitian dalam proses, komunikasi yang jelas,
+        dan komitmen untuk memberikan pengalaman layanan yang baik.
+      </p>
+    </div>
+
+  </div>
+</div>
+</section>
+
+
+<!-- PORTOFOLIO -->
+
+<section class="section portfolio" id="portofolio">
+<div class="container">
+
+  <div class="section-heading">
+    <div>
+      <div class="label">PORTOFOLIO</div>
+      <h2>Ruang untuk<br><span>karya Anda.</span></h2>
+    </div>
+
+    <p>
+      Berbagai kategori hasil cetak untuk kebutuhan
+      promosi, identitas, dan kemasan produk.
+    </p>
+  </div>
+
+
+  <div class="portfolio-grid">
+
+    <div class="portfolio-item">
+      <!-- FOTO PORTOFOLIO 1 -->
+      <img src="images/portfolio1.jpg" alt="Portofolio promosi">
+      <div class="portfolio-caption">
+        <small>01 / PROMOTIONAL</small>
+        <h3>Media Promosi</h3>
+      </div>
+    </div>
+
+    <div class="portfolio-item">
+      <!-- FOTO PORTOFOLIO 2 -->
+      <img src="images/portfolio2.jpg" alt="Portofolio branding">
+      <div class="portfolio-caption">
+        <small>02 / BRANDING</small>
+        <h3>Identitas Brand</h3>
+      </div>
+    </div>
+
+    <div class="portfolio-item">
+      <!-- FOTO PORTOFOLIO 3 -->
+      <img src="images/portfolio3.jpg" alt="Portofolio kemasan">
+      <div class="portfolio-caption">
+        <small>03 / PACKAGING</small>
+        <h3>Desain Kemasan</h3>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+
+<!-- KONTAK -->
+
+<section class="section contact" id="kontak">
+<div class="container contact-content">
+
+  <div class="contact-text">
+    <div class="label">HUBUNGI KAMI</div>
+
+    <h2>Mari mulai<br>dari <span>obrolan.</span></h2>
+
+    <p>
+      Ceritakan kebutuhan cetak Anda.
+      Kami siap membantu memberikan informasi
+      mengenai layanan dan proses pemesanan.
+    </p>
+
+    <div class="contact-detail">
+
+      <div>
+        <small>WHATSAPP</small>
+        <strong>+62 8XX-XXXX-XXXX</strong>
+      </div>
+
+      <div>
+        <small>EMAIL</small>
+        <strong>info@perusahaan.com</strong>
+      </div>
+
+      <div>
+        <small>ALAMAT</small>
+        <strong>Tambahkan alamat perusahaan</strong>
+      </div>
+
+    </div>
+  </div>
+
+
+  <form class="contact-form" id="contactForm">
+
+    <h3>Ada yang bisa kami bantu?</h3>
+
+    <label>Nama Lengkap</label>
+    <input type="text" id="nama" placeholder="Nama Anda" required>
+
+    <label>Email</label>
+    <input type="email" id="email" placeholder="nama@email.com" required>
+
+    <label>Layanan</label>
+    <select id="layananPilihan">
+      <option value="">Pilih layanan</option>
+      <option>Banner</option>
+      <option>Brosur</option>
+      <option>Stiker</option>
+      <option>Kemasan</option>
+      <option>Lainnya</option>
+    </select>
+
+    <label>Pesan</label>
+    <textarea id="pesan" rows="4"
+      placeholder="Tuliskan kebutuhan Anda..." required></textarea>
+
+    <button type="submit" class="btn">
+      Kirim melalui WhatsApp ↗
+    </button>
+
+  </form>
+
+</div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+  <div class="footer-content">
+
+    <h2>KIRAZ<span>PRINT.</span></h2>
+
+    <p>
+      PT. Kiraz Anugerah Perkasa<br>
+      Solusi percetakan untuk berbagai kebutuhan.
+    </p>
+
+    <a href="#beranda">Kembali ke atas ↑</a>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> PT. Kiraz Anugerah Perkasa</span>
+    <span>All Rights Reserved.</span>
+  </div>
+
+</div>
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// MENU MOBILE
+
+const menu = document.getElementById("menu");
+const navLinks = document.getElementById("navLinks");
+
+menu.addEventListener("click", function() {
+  navLinks.classList.toggle("active");
+
+  menu.textContent =
+    navLinks.classList.contains("active") ? "×" : "☰";
+});
+
+
+// TUTUP MENU SETELAH DIKLIK
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("active");
+    menu.textContent = "☰";
+  });
+});
+
+
+// TAHUN OTOMATIS
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+
+// FORM WHATSAPP
+
+document.getElementById("contactForm")
+.addEventListener("submit", function(e) {
+
+  e.preventDefault();
+
+  const nama = document.getElementById("nama").value;
+  const email = document.getElementById("email").value;
+  const layanan = document.getElementById("layananPilihan").value;
+  const pesan = document.getElementById("pesan").value;
+
+  // GANTI DENGAN NOMOR WHATSAPP PERUSAHAAN
+  const nomor = "628XXXXXXXXXX";
+
+  if (nomor.includes("X")) {
+    alert("Masukkan nomor WhatsApp perusahaan terlebih dahulu.");
+    return;
+  }
+
+  const text =
+    `Halo PT. Kiraz Anugerah Perkasa!
+
+Nama: ${nama}
+Email: ${email}
+Layanan: ${layanan}
+Pesan: ${pesan}`;
+
+  const url =
+    `https://wa.me/${nomor}?text=${encodeURIComponent(text)}`;
+
+  window.open(url, "_blank");
+
+});
+
+</script>
+
+</body>
+</html>
